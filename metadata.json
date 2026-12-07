@@ -1,0 +1,6 @@
+{
+  "name": "AI Talking Cat",
+  "description": "An interactive 3D virtual pet cat game with multilingual AI voice conversation, voice mimicry, pet care, room switching, customization, and mini-games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
